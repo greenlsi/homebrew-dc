@@ -42,9 +42,9 @@ class Minions < Formula
 
   desc "CLI for the Minions serverless AI agent framework"
   homepage "https://github.com/greenlsi/minions"
-  url "https://github.com/greenlsi/minions/releases/download/v0.3.7/minions-0.3.7.tar.gz",
+  url "https://github.com/greenlsi/minions/releases/download/v0.3.8/minions-0.3.8.tar.gz",
       using: GitHubPrivateRepositoryReleaseDownloadStrategy
-  sha256 "4d501521283c7088cf0c1476526c51e529964af2eba6d400ada5a5b71d58acc0"
+  sha256 "ac5efe2d21f5015cca08425dd5169ce49e9c5583385e0e8db3bfd0c7529c47a1"
   license "LicenseRef-Proprietary"
 
   depends_on "python@3.13"
