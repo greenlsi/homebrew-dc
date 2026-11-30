@@ -20,6 +20,6 @@ class RxnetPython < Formula
   end
 
   test do
-    system python3, "-c", "import rxnet"
+    system libexec/"bin/python", "-c", "import rxnet"
   end
 end
