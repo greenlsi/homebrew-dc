@@ -1,11 +1,11 @@
 class RxnetPython < Formula
-  version "1.1.3"
+  version "1.1.4"
   include Language::Python::Virtualenv
 
   desc "Reactive synchronous runtime library — Python implementation"
   homepage "https://github.com/greenlsi/rxnet"
-  url "https://github.com/greenlsi/rxnet/releases/download/v1.1.3/rxnet-1.1.3.tar.gz"
-  sha256 "a36fe7c824bd3f79fc01deca3b94e12d5364535e9a9cddd431cea25f0774e9e1"
+  url "https://github.com/greenlsi/rxnet/releases/download/v1.1.4/rxnet-1.1.4.tar.gz"
+  sha256 "5f30d09c3fc8b0ad4ee10b0cdcc72522108195cbb9fc4513ea3dbb52d6184c89"
   license "GPL-3.0-or-later"
 
   depends_on "python@3.12"

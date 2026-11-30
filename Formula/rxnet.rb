@@ -1,9 +1,9 @@
 class Rxnet < Formula
   desc "Reactive synchronous runtime library — C implementation"
   homepage "https://github.com/greenlsi/rxnet"
-  url "https://github.com/greenlsi/rxnet/archive/refs/tags/v1.1.3.tar.gz"
-  sha256 "7d3f97746764db7e181ce7fe864170598047c3875e6df9a85e00e4f93928a00b"
-  version "1.1.3"
+  url "https://github.com/greenlsi/rxnet/archive/refs/tags/v1.1.4.tar.gz"
+  sha256 "054adc11b5a6661230690565e455cfb6e83b8f2c7aead1d07ab101468c765e05"
+  version "1.1.4"
   license "GPL-3.0-or-later"
 
   def install
